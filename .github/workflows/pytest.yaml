@@ -37,7 +37,7 @@ jobs:
                     | tee pytest-coverage.txt
 
             - name: Pytest coverage comment
-              uses: MishaKav/pytest-coverage-comment@ce64cfb4332195faa36733a0364dda8849109f70 # main
+              uses: MishaKav/pytest-coverage-comment@4620f7ef826de954528cb3eb4c48af8fca48af49 # main
               with:
                   pytest-coverage-path: ./pytest-coverage.txt
                   junitxml-path: ./pytest.xml
